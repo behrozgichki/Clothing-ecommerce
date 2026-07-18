@@ -1,0 +1,6 @@
+{
+  "name": "AURA Apparel",
+  "description": "A premium, minimalist luxury fashion eCommerce store featuring editorial aesthetics, fluid motion, and responsive layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
